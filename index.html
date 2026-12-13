@@ -132,7 +132,7 @@ form.addEventListener('submit', async e => {
   if(!d) return;
   btn.disabled = true; btn.textContent = "Отправляем...";
   err.style.display = 'none';
-  if(!ENDPOINT_URL || includes("ВСТАВЬТЕ_СЮДА")){
+  if(!ENDPOINT_URL || ENDPOINT_URL.includes("ВСТАВЬТЕ_СЮДА")){
     downloadCSV();
     form.style.display='none';
     document.getElementById('ok').style.display='block';
