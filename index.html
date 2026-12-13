@@ -132,7 +132,7 @@ form.addEventListener('submit', async e => {
   if(!d) return;
   btn.disabled = true; btn.textContent = "Отправляем...";
   err.style.display = 'none';
-  if(!ENDPOINT_URL || ENDPOINT_URL === "ВСТАВЬТЕ_СЮДА_АДРЕС"){
+  if(!ENDPOINT_URL || ENDPOINT_URL === "https://script.google.com/macros/s/AKfycbxnyHvH5pXzHZtQy1dWPcysWIOxxEIJfP-9wgGu5A5c6E17CEZSkySzSZ374HgQ_rLJ1w/exec"){
     downloadCSV();
     form.style.display='none';
     document.getElementById('ok').style.display='block';
